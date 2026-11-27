@@ -102,6 +102,12 @@
             color:white;
         }
 
+        .btn-card{
+            background:#e2e8f0;
+            color:#1e3a8a;
+            margin-top:15px;
+        }
+
         .btn:hover{
             transform:translateY(-3px);
         }
@@ -139,21 +145,33 @@
             <div class="card">
                 <h3>🍴 Restaurantes</h3>
                 <p>Administración de restaurantes y sucursales.</p>
+                <a href="{% url 'restaurante_list' %}" class="btn btn-card">
+                    Ver restaurantes
+                </a>
             </div>
 
             <div class="card">
                 <h3>👥 Clientes</h3>
                 <p>Gestión completa de clientes registrados.</p>
+                <a href="{% url 'cliente_list' %}" class="btn btn-card">
+                    Ver clientes
+                </a>
             </div>
 
             <div class="card">
                 <h3>📅 Reservas</h3>
                 <p>Control de reservas y estados.</p>
+                <a href="{% url 'reserva_list' %}" class="btn btn-card">
+                    Ver reservas
+                </a>
             </div>
 
             <div class="card">
                 <h3>💳 Pagos</h3>
                 <p>Registro y seguimiento de pagos.</p>
+                <a href="{% url 'pago_list' %}" class="btn btn-card">
+                    Ver pagos
+                </a>
             </div>
 
         </div>

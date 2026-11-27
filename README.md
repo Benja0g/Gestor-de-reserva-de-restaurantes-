@@ -71,9 +71,24 @@ Luego abrir en el navegador:
 
 http://127.0.0.1:8000/
 
+## CRUD Web
+
+La aplicación incluye formularios web con diseño Bootstrap para administrar:
+
+- **Restaurantes:** `/restaurantes/`
+- **Clientes:** `/clientes/`
+- **Reservas:** `/reservas/`
+- **Pagos:** `/pagos/`
+
+En cada sección se puede listar, crear, consultar el detalle, editar y eliminar registros. Las rutas de creación usan `/crear/`; las rutas por registro usan `/<id>/`, `/<id>/editar/` y `/<id>/eliminar/`.
+
+Para registrar una reserva, debe existir al menos una sucursal con mesas y estados de reserva. Para registrar un pago, debe existir una reserva y un método de pago. Estos datos relacionados se pueden administrar desde el panel de Django o mediante la API REST.
+
 ## Panel de Administración
 
 http://127.0.0.1:8000/admin/
+
+Desde el panel se pueden administrar también sucursales, mesas, estados de reserva y métodos de pago.
 
 ## API REST
 
@@ -135,6 +150,18 @@ Actualmente el sistema cuenta con:
 - Gestión de pagos.
 - Panel de administración de Django.
 - Operaciones CRUD completas mediante API REST.
+- CRUD web para restaurantes, clientes, reservas y pagos con formularios Bootstrap.
+
+### Datos de ejemplo en la base configurada
+
+Se cargaron los siguientes datos de prueba para poder crear reservas y pagos:
+
+- Restaurante **Restaurante de prueba**, sucursal **Sucursal principal** (dirección: **Dirección de prueba**).
+- Cinco mesas con capacidades de 2, 2, 4, 4 y 6 personas.
+- Estados de reserva: **Pendiente**, **Confirmada** y **Cancelada**.
+- Métodos de pago: **Efectivo**, **Tarjeta de crédito**, **Tarjeta de débito** y **Transferencia bancaria**.
+
+Estos son datos de la base configurada en el entorno actual; no se crean automáticamente al instalar el proyecto en otra base de datos. En una instalación nueva, se pueden agregar desde el panel de administración o mediante los endpoints de la API.
 
 ## Autor
 
